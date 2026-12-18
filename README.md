@@ -1,5 +1,5 @@
 # Smart Student Skill & Career Analyzer
-
+https://share.google/niEhWnsiuv0ToLTvy
 An interactive, beginner-friendly Python and Streamlit dashboard that helps college students evaluate their academic performance, analyze technical skill readiness, discover aligned career paths, and generate a personalized performance report—without relying on any paid APIs or external services.
 
 ---
